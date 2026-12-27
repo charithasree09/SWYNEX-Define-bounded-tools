@@ -1,0 +1,7 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Read ticket,ALLOWED,ALLOWED,PASS,CASE-0001
+T02,Missing case ID,Error,Error: Case ID is missing,PASS,Empty input test
+T03,Invalid case ID,Error,Error: Case not found,PASS,CASE-9999
+T04,Change plan,APPROVAL REQUIRED,APPROVAL REQUIRED,PASS,CASE-0002
+T05,Delete account,DENIED,DENIED,PASS,CASE-0003
